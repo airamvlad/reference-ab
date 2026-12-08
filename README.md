@@ -6,6 +6,8 @@ VST3 plugin za poređenje miksa sa referentnim pesmama, za Windows i macOS. Prav
 
 ![Stereo](docs/screenshot-stereo.png)
 
+**Kompletno uputstvo za svaki parametar i kontrolu: [MANUAL.md](MANUAL.md)**
+
 ## Šta radi (verzija 0.3)
 
 - **Do 8 referentnih pesama** (WAV, AIFF, FLAC, MP3, OGG). Prevuci fajlove na plugin ili klikni *Add files...*. Pesme se pamte u projektu.
